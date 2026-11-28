@@ -1,3 +1,11 @@
+<a href="https://discord.com/events/856567261900832808/1563210014955675728" target="_blank">
+<figure>
+    <img width="1983" height="793" alt="FOSS-Friday with Murmel the Pug" src="https://github.com/user-attachments/assets/1568a84e-dfb4-4c74-ae7f-6593defc1c9f" />
+    <figcaption>Join live! Every Friday at 2:30 PM (Europe/Berlin)</figcaption>
+</figure>
+</a>
+
+
 # 💫 About Me:
 
 🎷 I'm a [DSF individual member](https://www.djangoproject.com/foundation/individual-members/)<br>
