@@ -56,6 +56,12 @@ I am a member of the Python Software Foundation and maintainer of several Python
 | [esupgrade] | ![](https://img.shields.io/github/stars/codingjoe/esupgrade?style=for-the-badge&logo=GitHub&label=&logoColor=white) | ![](https://img.shields.io/npm/v/esupgrade?style=for-the-badge&logo=npm&label=) | ![](https://img.shields.io/node/v/esupgrade?style=for-the-badge&logo=JavaScript&label=Node) | ![](https://img.shields.io/npm/l/esupgrade?style=for-the-badge&label=) | ![](https://img.shields.io/npm/dm/esupgrade?style=for-the-badge&logo=npm&label=) |
 | [esimport]  | ![](https://img.shields.io/github/stars/codingjoe/esimport?style=for-the-badge&logo=GitHub&label=&logoColor=white)  | ![](https://img.shields.io/npm/v/esimport?style=for-the-badge&logo=npm&label=)  | ![](https://img.shields.io/node/v/esupgrade?style=for-the-badge&logo=JavaScript&label=Node) | ![](https://img.shields.io/npm/l/esimport?style=for-the-badge&label=)  | ![](https://img.shields.io/npm/dm/esimport?style=for-the-badge&logo=npm&label=)  |
 
+### CSS
+
+| Name         | Repo                                                                                                                 | Package                                                                         | Node Version Support                                                                      | License                                                                 | Downloads (last month)                                                          |
+| ------------ | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| [cssupgrade] | ![](https://img.shields.io/github/stars/codingjoe/cssupgrade?style=for-the-badge&logo=GitHub&label=&logoColor=white) | ![](https://img.shields.io/npm/v/cssupgrade?style=for-the-badge&logo=npm&label=) | ![](https://img.shields.io/node/v/cssupgrade?style=for-the-badge&logo=Node.js&label=Node) | ![](https://img.shields.io/npm/l/cssupgrade?style=for-the-badge&label=) | ![](https://img.shields.io/npm/dm/cssupgrade?style=for-the-badge&logo=npm&label=) |
+
 ### Hardware & Obscure
 
 | Name        | Repo  | Description |
@@ -85,6 +91,7 @@ I am a member of the Python Software Foundation and maintainer of several Python
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
+[cssupgrade]: https://github.com/codingjoe/cssupgrade
 [threadmill]: https://github.com/codingjoe/threadmill
 [django-crontask]: https://github.com/codingjoe/django-crontask
 [django-dynamic-filenames]: https://github.com/codingjoe/django-dynamic-filenames
