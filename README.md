@@ -1,16 +1,16 @@
-<a href="https://discord.com/events/856567261900832808/1563210014955675728" target="_blank">
+<a href="https://foss-fridays.com" target="_blank">
 <figure>
     <img width="1983" height="793" alt="FOSS-Friday with Murmel the Pug" src="https://github.com/user-attachments/assets/1568a84e-dfb4-4c74-ae7f-6593defc1c9f" />
-    <figcaption>Join live! Every Friday at 2:30 PM (Europe/Berlin)</figcaption>
+    <figcaption>Join live! Every Friday at 2:30 PM (Europe/Berlin): foss-fridays.com</figcaption>
 </figure>
 </a>
 
 
 # 💫 About Me:
 
-🎷 I'm a [DSF individual member](https://www.djangoproject.com/foundation/individual-members/)<br>
+🎷 I'm a [DSF individual member](https://www.djangoproject.com/foundation/individual-members/) and member of [triage & review team](https://www.djangoproject.com/foundation/teams/#triage-review-team)<br>
 🐍 I'm a [PSF contributing member](https://psfmember.org/)<br>
-🔭 I’m currently working on [relay](https://github.com/codingjoe/relay)<br>👯 I’m looking to collaborate on **applied AI**<br>🤝 I’m looking for help with **parenting**<br>🌱 I’m currently learning **Italian**<br>💬 Ask me about **Django**<br>⚡ Fun fact: _[I like trains](https://youtu.be/5DjOL2we8ko?si=HBRIkz7jgviNVCHP)_
+🔭 I’m currently working on [relay](https://github.com/codingjoe/relay)<br>👯 I’m looking to collaborate on **[foss-fridays.com](https://foss-fidays.com)**<br>🤝 I’m looking for help with **parenting**<br>🌱 I’m currently learning **Italian**<br>💬 Ask me about **Django**<br>⚡ Fun fact: _[I like trains](https://youtu.be/5DjOL2we8ko?si=HBRIkz7jgviNVCHP)_
 
 ## Sponsors
 
