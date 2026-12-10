@@ -5,7 +5,6 @@
 </figure>
 </a>
 
-
 # 💫 About Me:
 
 🎷 I'm a [DSF individual member](https://www.djangoproject.com/foundation/individual-members/) and member of [triage & review team](https://www.djangoproject.com/foundation/teams/#triage-review-team)<br>
@@ -31,9 +30,9 @@ I am a member of the Django Software Foundation, [frequent contributor](https://
 | [joeflow]                  | ![](https://img.shields.io/github/stars/codingjoe/joeflow?style=for-the-badge&logo=GitHub&label=&logoColor=white)                  | ![](https://img.shields.io/pypi/v/joeflow?style=for-the-badge&logo=pypi&label=&logoColor=white)                  | ![](https://img.shields.io/pypi/pyversions/joeflow?style=for-the-badge&logo=Python&label=&logoColor=white)                  | ![](https://img.shields.io/pypi/frameworkversions/django/joeflow?style=for-the-badge&logo=Django&label=&logoColor=white)                  | ![](https://img.shields.io/pypi/l/joeflow?style=for-the-badge&label=)                  | ![](https://img.shields.io/pypi/dm/joeflow?style=for-the-badge&logo=pypi&label=&logoColor=white)                  |
 | [django-s3file]            | ![](https://img.shields.io/github/stars/codingjoe/django-s3file?style=for-the-badge&logo=GitHub&label=&logoColor=white)            | ![](https://img.shields.io/pypi/v/django-s3file?style=for-the-badge&logo=pypi&label=&logoColor=white)            | ![](https://img.shields.io/pypi/pyversions/django-s3file?style=for-the-badge&logo=Python&label=&logoColor=white)            | ![](https://img.shields.io/pypi/frameworkversions/django/django-s3file?style=for-the-badge&logo=Django&label=&logoColor=white)            | ![](https://img.shields.io/pypi/l/django-s3file?style=for-the-badge&label=)            | ![](https://img.shields.io/pypi/dm/django-s3file?style=for-the-badge&logo=pypi&label=&logoColor=white)            |
 | [django-crontask]          | ![](https://img.shields.io/github/stars/codingjoe/django-crontask?style=for-the-badge&logo=GitHub&label=&logoColor=white)          | ![](https://img.shields.io/pypi/v/django-crontask?style=for-the-badge&logo=pypi&label=&logoColor=white)          | ![](https://img.shields.io/pypi/pyversions/django-crontask?style=for-the-badge&logo=Python&label=&logoColor=white)          | ![](https://img.shields.io/pypi/frameworkversions/django/django-crontask?style=for-the-badge&logo=Django&label=&logoColor=white)          | ![](https://img.shields.io/pypi/l/django-crontask?style=for-the-badge&label=)          | ![](https://img.shields.io/pypi/dm/django-crontask?style=for-the-badge&logo=pypi&label=&logoColor=white)          |
-| [threadmill]          | ![](https://img.shields.io/github/stars/codingjoe/threadmill?style=for-the-badge&logo=GitHub&label=&logoColor=white)          | ![](https://img.shields.io/pypi/v/threadmill?style=for-the-badge&logo=pypi&label=&logoColor=white)          | ![](https://img.shields.io/pypi/pyversions/threadmill?style=for-the-badge&logo=Python&label=&logoColor=white)          | ![](https://img.shields.io/pypi/frameworkversions/django/threadmill?style=for-the-badge&logo=Django&label=&logoColor=white)          | ![](https://img.shields.io/pypi/l/threadmill?style=for-the-badge&label=)          | ![](https://img.shields.io/pypi/dm/threadmill?style=for-the-badge&logo=pypi&label=&logoColor=white)          |
+| [threadmill]               | ![](https://img.shields.io/github/stars/codingjoe/threadmill?style=for-the-badge&logo=GitHub&label=&logoColor=white)               | ![](https://img.shields.io/pypi/v/threadmill?style=for-the-badge&logo=pypi&label=&logoColor=white)               | ![](https://img.shields.io/pypi/pyversions/threadmill?style=for-the-badge&logo=Python&label=&logoColor=white)               | ![](https://img.shields.io/pypi/frameworkversions/django/threadmill?style=for-the-badge&logo=Django&label=&logoColor=white)               | ![](https://img.shields.io/pypi/l/threadmill?style=for-the-badge&label=)               | ![](https://img.shields.io/pypi/dm/threadmill?style=for-the-badge&logo=pypi&label=&logoColor=white)               |
 | [django-mail-auth]         | ![](https://img.shields.io/github/stars/codingjoe/django-mail-auth?style=for-the-badge&logo=GitHub&label=&logoColor=white)         | ![](https://img.shields.io/pypi/v/django-mail-auth?style=for-the-badge&logo=pypi&label=&logoColor=white)         | ![](https://img.shields.io/pypi/pyversions/django-mail-auth?style=for-the-badge&logo=Python&label=&logoColor=white)         | ![](https://img.shields.io/pypi/frameworkversions/django/django-mail-auth?style=for-the-badge&logo=Django&label=&logoColor=white)         | ![](https://img.shields.io/pypi/l/django-mail-auth?style=for-the-badge&label=)         | ![](https://img.shields.io/pypi/dm/django-mail-auth?style=for-the-badge&logo=pypi&label=&logoColor=white)         |
-| [django-letter]         | ![](https://img.shields.io/github/stars/codingjoe/django-letter?style=for-the-badge&logo=GitHub&label=&logoColor=white)         | ![](https://img.shields.io/pypi/v/django-letter?style=for-the-badge&logo=pypi&label=&logoColor=white)         | ![](https://img.shields.io/pypi/pyversions/django-letter?style=for-the-badge&logo=Python&label=&logoColor=white)         | ![](https://img.shields.io/pypi/frameworkversions/django/django-letter?style=for-the-badge&logo=Django&label=&logoColor=white)         | ![](https://img.shields.io/pypi/l/django-letter?style=for-the-badge&label=)         | ![](https://img.shields.io/pypi/dm/django-letter?style=for-the-badge&logo=pypi&label=&logoColor=white)         |
+| [django-letter]            | ![](https://img.shields.io/github/stars/codingjoe/django-letter?style=for-the-badge&logo=GitHub&label=&logoColor=white)            | ![](https://img.shields.io/pypi/v/django-letter?style=for-the-badge&logo=pypi&label=&logoColor=white)            | ![](https://img.shields.io/pypi/pyversions/django-letter?style=for-the-badge&logo=Python&label=&logoColor=white)            | ![](https://img.shields.io/pypi/frameworkversions/django/django-letter?style=for-the-badge&logo=Django&label=&logoColor=white)            | ![](https://img.shields.io/pypi/l/django-letter?style=for-the-badge&label=)            | ![](https://img.shields.io/pypi/dm/django-letter?style=for-the-badge&logo=pypi&label=&logoColor=white)            |
 | [django-dynamic-filenames] | ![](https://img.shields.io/github/stars/codingjoe/django-dynamic-filenames?style=for-the-badge&logo=GitHub&label=&logoColor=white) | ![](https://img.shields.io/pypi/v/django-dynamic-filenames?style=for-the-badge&logo=pypi&label=&logoColor=white) | ![](https://img.shields.io/pypi/pyversions/django-dynamic-filenames?style=for-the-badge&logo=Python&label=&logoColor=white) | ![](https://img.shields.io/pypi/frameworkversions/django/django-dynamic-filenames?style=for-the-badge&logo=Django&label=&logoColor=white) | ![](https://img.shields.io/pypi/l/django-dynamic-filenames?style=for-the-badge&label=) | ![](https://img.shields.io/pypi/dm/django-dynamic-filenames?style=for-the-badge&logo=pypi&label=&logoColor=white) |
 | [django-vies]              | ![](https://img.shields.io/github/stars/codingjoe/django-vies?style=for-the-badge&logo=GitHub&label=&logoColor=white)              | ![](https://img.shields.io/pypi/v/django-vies?style=for-the-badge&logo=pypi&label=&logoColor=white)              | ![](https://img.shields.io/pypi/pyversions/django-vies?style=for-the-badge&logo=Python&label=&logoColor=white)              | ![](https://img.shields.io/pypi/frameworkversions/django/django-vies?style=for-the-badge&logo=Django&label=&logoColor=white)              | ![](https://img.shields.io/pypi/l/django-vies?style=for-the-badge&label=)              | ![](https://img.shields.io/pypi/dm/django-vies?style=for-the-badge&logo=pypi&label=&logoColor=white)              |
 | [django-esm]               | ![](https://img.shields.io/github/stars/codingjoe/django-esm?style=for-the-badge&logo=GitHub&label=&logoColor=white)               | ![](https://img.shields.io/pypi/v/django-esm?style=for-the-badge&logo=pypi&label=&logoColor=white)               | ![](https://img.shields.io/pypi/pyversions/django-esm?style=for-the-badge&logo=Python&label=&logoColor=white)               | ![](https://img.shields.io/pypi/frameworkversions/django/django-esm?style=for-the-badge&logo=Django&label=&logoColor=white)               | ![](https://img.shields.io/pypi/l/django-esm?style=for-the-badge&label=)               | ![](https://img.shields.io/pypi/dm/django-esm?style=for-the-badge&logo=pypi&label=&logoColor=white)               |
@@ -58,17 +57,17 @@ I am a member of the Python Software Foundation and maintainer of several Python
 
 ### CSS
 
-| Name         | Repo                                                                                                                 | Package                                                                         | Node Version Support                                                                      | License                                                                 | Downloads (last month)                                                          |
-| ------------ | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Name         | Repo                                                                                                                 | Package                                                                          | Node Version Support                                                                      | License                                                                 | Downloads (last month)                                                            |
+| ------------ | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | [cssupgrade] | ![](https://img.shields.io/github/stars/codingjoe/cssupgrade?style=for-the-badge&logo=GitHub&label=&logoColor=white) | ![](https://img.shields.io/npm/v/cssupgrade?style=for-the-badge&logo=npm&label=) | ![](https://img.shields.io/node/v/cssupgrade?style=for-the-badge&logo=Node.js&label=Node) | ![](https://img.shields.io/npm/l/cssupgrade?style=for-the-badge&label=) | ![](https://img.shields.io/npm/dm/cssupgrade?style=for-the-badge&logo=npm&label=) |
 
 ### Hardware & Obscure
 
-| Name        | Repo  | Description |
-| --- | --- | --- |
-| [MusicBeam] | ![](https://img.shields.io/github/stars/codingjoe/MusicBeam?style=for-the-badge&logo=GitHub&label=&logoColor=white) | Multi platform software that allows using a projector as a RGB laser. |
-| [DP100] | ![](https://img.shields.io/github/stars/codingjoe/DP100-WebApp?style=for-the-badge&logo=GitHub&label=&logoColor=white) | A web interface for the DP100 digital power supply. |
-| [ykman-tui] | ![](https://img.shields.io/github/stars/codingjoe/ykman-tui?style=for-the-badge&logo=GitHub&label=&logoColor=white) | YubiKey TUI to manage hardware keys. |
+| Name        | Repo                                                                                                                   | Description                                                           |
+| ----------- | ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| [MusicBeam] | ![](https://img.shields.io/github/stars/codingjoe/MusicBeam?style=for-the-badge&logo=GitHub&label=&logoColor=white)    | Multi platform software that allows using a projector as a RGB laser. |
+| [DP100]     | ![](https://img.shields.io/github/stars/codingjoe/DP100-WebApp?style=for-the-badge&logo=GitHub&label=&logoColor=white) | A web interface for the DP100 digital power supply.                   |
+| [ykman-tui] | ![](https://img.shields.io/github/stars/codingjoe/ykman-tui?style=for-the-badge&logo=GitHub&label=&logoColor=white)    | YubiKey TUI to manage hardware keys.                                  |
 
 ## 🌐 Socials:
 
@@ -93,25 +92,25 @@ I am a member of the Python Software Foundation and maintainer of several Python
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 [cssupgrade]: https://github.com/codingjoe/cssupgrade
-[threadmill]: https://github.com/codingjoe/threadmill
 [django-crontask]: https://github.com/codingjoe/django-crontask
 [django-dynamic-filenames]: https://github.com/codingjoe/django-dynamic-filenames
 [django-esm]: https://github.com/codingjoe/django-esm
 [django-health-check]: https://github.com/codingjoe/django-health-check
 [django-hijack]: https://github.com/django-hijack/django-hijack
-[django-mail-auth]: https://github.com/codingjoe/django-mail-auth
 [django-letter]: https://github.com/codingjoe/django-letter
+[django-mail-auth]: https://github.com/codingjoe/django-mail-auth
 [django-pictures]: https://github.com/codingjoe/django-pictures
 [django-s3file]: https://github.com/codingjoe/django-s3file
 [django-select2]: https://github.com/codingjoe/django-select2
 [django-vies]: https://github.com/codingjoe/django-vies
+[dp100]: https://github.com/codingjoe/DP100-WebApp
 [esimport]: https://github.com/codingjoe/esimport
 [esupgrade]: https://github.com/codingjoe/esupgrade
 [flit-gettext]: https://github.com/codingjoe/flit-gettext
 [joeflow]: https://github.com/codingjoe/joeflow
+[musicbeam]: https://github.com/codingjoe/MusicBeam
 [relint]: https://github.com/codingjoe/relint
 [ssdp]: https://github.com/codingjoe/ssdp
-[MusicBeam]: https://github.com/codingjoe/MusicBeam
-[DP100]: https://github.com/codingjoe/DP100-WebApp
+[threadmill]: https://github.com/codingjoe/threadmill
+[voip]: https://github.com/codingjoe/VoIP
 [ykman-tui]: https://github.com/codingjoe/ykman-tui
-[VoIP]: https://github.com/codingjoe/VoIP
