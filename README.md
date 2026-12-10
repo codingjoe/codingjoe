@@ -68,6 +68,7 @@ I am a member of the Python Software Foundation and maintainer of several Python
 | --- | --- | --- |
 | [MusicBeam] | ![](https://img.shields.io/github/stars/codingjoe/MusicBeam?style=for-the-badge&logo=GitHub&label=&logoColor=white) | Multi platform software that allows using a projector as a RGB laser. |
 | [DP100] | ![](https://img.shields.io/github/stars/codingjoe/DP100-WebApp?style=for-the-badge&logo=GitHub&label=&logoColor=white) | A web interface for the DP100 digital power supply. |
+| [ykman-tui] | ![](https://img.shields.io/github/stars/codingjoe/ykman-tui?style=for-the-badge&logo=GitHub&label=&logoColor=white) | YubiKey TUI to manage hardware keys. |
 
 ## 🌐 Socials:
 
@@ -112,4 +113,5 @@ I am a member of the Python Software Foundation and maintainer of several Python
 [ssdp]: https://github.com/codingjoe/ssdp
 [MusicBeam]: https://github.com/codingjoe/MusicBeam
 [DP100]: https://github.com/codingjoe/DP100-WebApp
+[ykman-tui]: https://github.com/codingjoe/ykman-tui
 [VoIP]: https://github.com/codingjoe/VoIP
