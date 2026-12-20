@@ -9,7 +9,7 @@
 
 🎷 I'm a [DSF individual member](https://www.djangoproject.com/foundation/individual-members/) and member of [triage & review team](https://www.djangoproject.com/foundation/teams/#triage-review-team)<br>
 🐍 I'm a [PSF contributing member](https://psfmember.org/)<br>
-🔭 I’m currently working on [relay](https://github.com/codingjoe/relay)<br>👯 I’m looking to collaborate on **[foss-fridays.com](https://foss-fidays.com)**<br>🤝 I’m looking for help with **parenting**<br>🌱 I’m currently learning **Italian**<br>💬 Ask me about **Django**<br>⚡ Fun fact: _[I like trains](https://youtu.be/5DjOL2we8ko?si=HBRIkz7jgviNVCHP)_
+🔭 I’m currently working on [django.health](https://django.health)<br>👯 I’m looking to collaborate on **[foss-fridays.com](https://foss-fidays.com)**<br>🤝 I’m looking for help with **parenting**<br>🌱 I’m currently learning **Italian**<br>💬 Ask me about **Django**<br>⚡ Fun fact: _[https://is.django.fast?]([https://youtu.be/5DjOL2we8ko?si=HBRIkz7jgviNVCHP](https://is.django.fast?))_
 
 ## Sponsors
 
