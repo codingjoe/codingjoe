@@ -82,9 +82,6 @@ AI skills and plugins for Claude Code, Codex, and other coding agents. Install t
 | [naming-things]    | ![](https://img.shields.io/github/stars/codingjoe/naming-things?style=for-the-badge&logo=GitHub&label=&logoColor=white)    | ![](https://img.shields.io/github/last-commit/codingjoe/naming-things?style=for-the-badge&logo=GitHub&label=&logoColor=white)    | Naming conventions for classes, functions, variables, and tests. |
 | [superjoe]         | ![](https://img.shields.io/github/stars/codingjoe/superjoe?style=for-the-badge&logo=GitHub&label=&logoColor=white)         | ![](https://img.shields.io/github/last-commit/codingjoe/superjoe?style=for-the-badge&logo=GitHub&label=&logoColor=white)         | AI skills and Joe's artificial alter egos.                       |
 | [einfache-sprache] | ![](https://img.shields.io/github/stars/codingjoe/einfache-sprache?style=for-the-badge&logo=GitHub&label=&logoColor=white) | ![](https://img.shields.io/github/last-commit/codingjoe/einfache-sprache?style=for-the-badge&logo=GitHub&label=&logoColor=white) | German plain-language skill to DIN 8581-1.                       |
-| [claude-plugins]   | ![](https://img.shields.io/github/stars/codingjoe/claude-plugins?style=for-the-badge&logo=GitHub&label=&logoColor=white)   | ![](https://img.shields.io/github/last-commit/codingjoe/claude-plugins?style=for-the-badge&logo=GitHub&label=&logoColor=white)   | Plugin marketplace collecting skills and MCP servers.            |
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 [claude-plugins]: https://github.com/codingjoe/claude-plugins
 [cssupgrade]: https://github.com/codingjoe/cssupgrade
