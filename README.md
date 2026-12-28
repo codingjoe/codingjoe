@@ -5,7 +5,7 @@
 </figure>
 </a>
 
-# 💫 About Me:
+# About Joe
 
 🎷 I'm a [DSF individual member](https://www.djangoproject.com/foundation/individual-members/) and member of [triage & review team](https://www.djangoproject.com/foundation/teams/#triage-review-team)<br>
 🐍 I'm a [PSF contributing member](https://psfmember.org/)<br>
